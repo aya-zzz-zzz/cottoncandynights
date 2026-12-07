@@ -4,8 +4,10 @@
 ._container_bb78f1d{background: color-mix(in srgb, rgb(var(--card2), .7) 95%, rgba(255, 255, 255, 0.7) 5%) ! Important;;
     backdrop-filter: blur(3px) contrast(1.1);
     border: solid 2px rgb(var(--cover-Vib1),.1); 
-    box-shadow: 0px 2px .5em rgb(var(--cover-LVib1),.1);
+    box-shadow: 0px 2px .5em rgb(var(--cover-LVib1),.025);
 ._button_6808704:hover:not(:disabled), ._button_6808704:focus-visible:not(:disabled){
    background-color: rgb(var(--cover-Vib1),.7);
    box-shadow: inset 0px 0px 1em rgb(var(--cover-LVib1)), 0px 0px .3em rgb(var(--cover-DVib1),.3);}
 ._button_6808704:disabled{filter: opacity(.5);}}}
+[data-test="navigation-arrows"]{
+._marketIcon_1664p_1._singleColor_1664p_6 *{fill: rgb(var(--maintxt)) !Important;}}
