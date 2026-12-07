@@ -23,8 +23,8 @@
         --cover-DVib2:     0, 7, 67    ; /* darker version of second vibrant color*/
         --cover-LVib2:     179, 224, 255 ; /* lighter version of second vibrant color*/
 
-        --card:      25, 21, 39 ; /* color of cards and some buttons, should match background color but contrast just enough to be visible*/
-        --card2:     39, 36, 53 ; /* slightly lighter and/or more saturated version of base card color*/
+        --card:      37, 30, 56 ; /* color of cards and some buttons, should match background color but contrast just enough to be visible*/
+        --card2:     40, 33, 59 ; /* slightly lighter and/or more saturated version of base card color*/
         --cardacc: 164, 158, 199; /* very pale version of card color mainly for hover effects*/
         --cardacc2: 179, 224, 255; /*light version of card color mainly for selected sidebar icon*/
         --cardborder: color-mix(in srgb, rgb(var(--card)) 65%, rgb(var(--card2))35% ) ; /*light version of card color mainly for selected sidebar icon*/
@@ -33,16 +33,16 @@
         --cover-DMut1:     32, 32, 32      ; /* darker version of muted color*/
         --cover-LMut1:     239, 188, 236 ; /* light version of muted color*/
 
-        --cover-F00T:      35, 32, 49 ; /*footer color (not now-playing)*/
+        --cover-F00T:     45, 38, 64 ; /*footer color (not now-playing)*/
         --cover-F00TBAR1:  148, 195, 216   ; /*footer progress bar color (not now-playing)*/
         --cover-F00TBAR1BG: 82, 82, 107, 1;
         --cover-F00TD:     74, 66, 58    ; /*should be a darker version of F00T color*/
-        --footcard: rgba(70, 70, 87, 0.333);
+        --footcard: rgba(76, 76, 104, 0.333);
 
         --F00TNP: 23, 5, 64; /*footer color and lyrics container gb now-playing*/
         --F00TBARNP: 204, 225, 239   ; /*footer progress bar color (now-playing)*/
         --F00TBARNPBG:  82, 82, 107, 1  ; /*footer progress bar bg color (now-playing)*/
-	    --footcard2: rgb(70, 70, 87, 0.333);
+	    --footcard2: rgba(59, 59, 83, 0.333);
         --npbrdrclr: rgba(42, 42,55, .0); /*now playing lyrics container border color*/
 
         --NPBG: rgba(39, 36, 53, 0.5);
@@ -51,11 +51,11 @@
         --glowmult: 0;
 
         /*bhdf doesnt do nuthin it's just here to make color picking easier*/
-        --bhdf:    rgb(240, 156, 236);
+        --bhdf:    rgb(45, 38, 64);
 
         --carddelay: -240ms; /*controls delay for the hover animation for the album/playlist cards, what looks "right" weirdly depends on the colors you're using. usually somewhere between -200ms and -300ms*/
 
-        --cover-S1D3B4R:     color-mix(in srgb, rgba(172, 172, 172, 0.513) 3% , rgb(35, 32, 49, .6) 97%); /*controls sidebar background-color*/
+        --cover-S1D3B4R:     color-mix(in srgb, rgba(172, 172, 172, 0.513) 3% , rgb(45, 38, 64, .6) 97%); /*controls sidebar background-color*/
         --sbacc:     rgb(48, 43, 69); /*controls sidebar nav-item/folder bg*/
 
         --sephue: 183deg;   /*controls sidebar album colorization & artist page top picture colorization, adjust to the color you want*/
@@ -80,7 +80,7 @@
         --vTXT: rgb(17, 17, 27); /*should vaguely match --cover-Vib2*/
         /*MAIN BUTTONS ( PLAY / SHUFFLE BUTTONS BUT ALSO OTHER STUFF SOMETIMES)*/
         --but1: rgb(230, 132, 225);
-        --but2: rgb(160, 217, 255);
+        --but2: rgb(134, 191, 229);
         
         --ylw: #ffefd3;
         --blu: rgb(172, 230, 255);
